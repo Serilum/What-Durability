@@ -1,5 +1,5 @@
 <h2>What Durability</h2>
-<p><a href="https://github.com/Serilum/What-Durability"><img src="https://serilum.com/assets/images/logo/what-durability.png"></a></p><h2>Download</h2>
+<p><a href="https://github.com/Serilum/What-Durability"><img src="https://workflow.serilum.com/web/logo/128/what-durability.png" width="100" height="100"></a></p><h2>Download</h2>
 <p>You can download What Durability on CurseForge and Modrinth:</p><p>&nbsp;&nbsp;CurseForge: &nbsp;&nbsp;<a href="https://curseforge.com/minecraft/mc-mods/what-durability">https://curseforge.com/minecraft/mc-mods/what-durability</a><br>&nbsp;&nbsp;Modrinth: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://modrinth.com/mod/what-durability">https://modrinth.com/mod/what-durability</a></p>
 <h2>Issue Tracker</h2>
 <p>To keep a better overview of all mods, the issue tracker is located in a separate repository.<br>&nbsp;&nbsp;For issues, ideas, suggestions or anything else, please follow this link:</p>
@@ -11,9 +11,15 @@
 <p style="text-align:center"><a href="https://serilum.com/" target="_blank" rel="nofollow"><img src="https://cdn.serilum.com/description/header/header.png" alt="A Serilum Mod. Made with love. Lots of active mods for Fabric, Forge and Neo!" width="838" height="400"></a></p>
 <p style="text-align:center"><a href="https://curseforge.com/members/serilum/projects" target="_blank" rel="nofollow"><img src="https://workflow.serilum.com/badges/svg/curseforge.svg" alt="CurseForge" width="200"></a> <a href="https://modrinth.com/user/Serilum" target="_blank" rel="nofollow"><img src="https://workflow.serilum.com/badges/svg/modrinth.svg" alt="Modrinth" width="200"></a> <a href="https://patreon.com/serilum" target="_blank" rel="nofollow"><img src="https://workflow.serilum.com/badges/svg/patreon.svg" alt="Patreon" width="200"></a> <a href="https://youtube.com/@serilum" target="_blank" rel="nofollow"><img src="https://workflow.serilum.com/badges/svg/youtube.svg" alt="YouTube" width="200"></a></p>
 <h2><br><img src="https://cdn.serilum.com/description/nameplate/about-the-mod.svg" alt="About the mod" width="838" height="64"></h2>
-<p><span style="font-size:18px">What Durability? removes all durability from items, allowing players to use them infinitely. This is similar to other games such as Terraria and Stardew Valley. You probably wouldn't use this in a general playthrough, but it can be used for RPG modpacks where the main goal isn't to gather resources, but to accomplish a certain objective. Works for all modded items.<br></span></p>
+<p><span style="font-size:18px">What Durability? removes all durability from items, allowing players to use them infinitely. This is similar to other games such as Terraria and Stardew Valley. You probably wouldn't use this in a general playthrough, but it can be used for RPG modpacks where the main goal isn't to gather resources, but to accomplish a certain objective. Works for all modded items. Items that should keep their durability can be added in the config.<br></span></p>
 <h2><br><br><img src="https://cdn.serilum.com/description/nameplate/dependencies.svg" alt="Dependencies" width="838" height="64"></h2>
 <p><a href="https://curseforge.com/minecraft/mc-mods/collective" target="_blank" rel="nofollow"><img src="https://cdn.serilum.com/description/badges/dependencies/requires/collective.svg" alt="Requires Collective" width="251" height="49"></a><br><img src="https://cdn.serilum.com/description/badges/environment/server.svg" alt="Environment: Server" width="220" height="49"></p>
+<h2><br><br><br><img src="https://cdn.serilum.com/description/nameplate/configurable.svg" alt="Configurable" width="838" height="64"></h2>
+<p><a href="https://serilum.com/configuration-guide" target="_blank" rel="nofollow"><img src="https://cdn.serilum.com/description/badges/configuration-guide.svg" alt="Configuration guide" width="220" height="49"></a></p>
+<p>&nbsp;&nbsp;&nbsp;<span style="font-size:18px">All available config options:</span></p>
+<div class="spoiler" style="margin-left:10px;padding-left:10px">
+<p><span style="font-size:14px"><strong>itemsWithDurability</strong></span><span style="font-size:12px;color:#8a8d91">&nbsp;&nbsp;default ""</span><br><span style="font-size:13px">Items that keep their durability, separated by a comma. Item tags work too, starting with a '#'. For example: 'minecraft:elytra,#minecraft:trimmable_armor'. When the mod is installed on a server, the list of the server is used.</span><br><br></p>
+</div>
 <h2><br><br><br><img src="https://cdn.serilum.com/description/nameplate/showcase.svg" alt="Showcase" width="838" height="64"></h2>
 <p>You can use any tool infinitely:</p>
 <details><summary>Show Spoiler</summary>
