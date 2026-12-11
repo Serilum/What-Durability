@@ -1,7 +1,7 @@
 package com.serilum.whatdurability;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.whatdurability.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.whatdurability.neoforge.events.NeoForgeDurabilityClientEvents;
 import com.serilum.whatdurability.util.Reference;

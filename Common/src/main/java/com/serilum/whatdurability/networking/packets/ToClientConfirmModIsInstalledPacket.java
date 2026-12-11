@@ -1,7 +1,7 @@
 package com.serilum.whatdurability.networking.packets;
 
-import com.natamus.collective.implementations.networking.data.PacketContext;
-import com.natamus.collective.implementations.networking.data.Side;
+import com.serilum.collective.implementations.networking.data.PacketContext;
+import com.serilum.collective.implementations.networking.data.Side;
 import com.serilum.whatdurability.data.Variables;
 import com.serilum.whatdurability.util.Reference;
 import net.minecraft.network.FriendlyByteBuf;

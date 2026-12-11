@@ -1,6 +1,6 @@
 package com.serilum.whatdurability.networking;
 
-import com.natamus.collective.implementations.networking.api.Network;
+import com.serilum.collective.implementations.networking.api.Network;
 import com.serilum.whatdurability.networking.packets.ToClientConfirmModIsInstalledPacket;
 import com.serilum.whatdurability.networking.packets.ToServerAskIfModIsInstalledPacket;
 

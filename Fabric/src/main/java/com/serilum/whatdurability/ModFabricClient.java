@@ -1,6 +1,6 @@
 package com.serilum.whatdurability;
 
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.whatdurability.events.DurabilityClientEvents;
 import com.serilum.whatdurability.util.Reference;
 import net.fabricmc.api.ClientModInitializer;
